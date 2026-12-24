@@ -9,4 +9,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1089-duplicate-zeros](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/1089-duplicate-zeros) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
