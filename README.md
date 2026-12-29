@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0035-search-insert-position) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0485-max-consecutive-ones) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [1089-duplicate-zeros](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/1089-duplicate-zeros) |
 ## Math
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0136-single-number) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/pavananuganti630/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
